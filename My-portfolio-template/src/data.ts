@@ -23,7 +23,7 @@ export const books: Book[] = [
     href: "https://www.webnovel.com/book/36131515608958405",
     platform: "Webnovel",
     cloth: "#7a0e22",
-    cover: "images/unbidden-cover.jpg",
+    cover: "book8.jpg.png",
   },
   {
     no: "02",
@@ -36,6 +36,8 @@ export const books: Book[] = [
     href: "https://www.webnovel.com/book/marked-by-the-alpha-boss-%5Bbl%5D_33428410408373205",
     platform: "Webnovel",
     cloth: "#16213e",
+    cover: "book1.jpg.png",
+
   },
   {
     no: "03",
@@ -48,6 +50,7 @@ export const books: Book[] = [
     href: "https://www.webnovel.com/book/not-yours-(bl)_32127632408936905",
     platform: "Webnovel",
     cloth: "#3a1f44",
+    cover: "book2.jpg.png",
   },
   {
     no: "04",
@@ -59,6 +62,7 @@ export const books: Book[] = [
     href: "https://www.goodnovel.com/book/My-Model-BL_31001049601",
     platform: "Goodnovel",
     cloth: "#1e3a32",
+    cover: "book3.jpg.png",
   },
   {
     no: "05",
@@ -71,6 +75,7 @@ export const books: Book[] = [
     href: "https://www.webnovel.com/book/dark-love-(bl)_33119967500275405",
     platform: "Webnovel",
     cloth: "#12101a",
+    cover: "book4.jpg.png",
   },
   {
     no: "06",
@@ -83,6 +88,7 @@ export const books: Book[] = [
     href: "https://www.goodnovel.com/book/Marked-by-the-Mafia-Boss-BL_31001183959",
     platform: "Goodnovel",
     cloth: "#4a1017",
+    cover: "book5.jpg.png",
   },
   {
     no: "07",
@@ -94,6 +100,7 @@ export const books: Book[] = [
     href: "https://www.webnovel.com/book/the-mafia-king-is-obsessed-with-his-alpha-doctor-it%E2%80%99s-a-problem_34742029500460105",
     platform: "Webnovel",
     cloth: "#0f2f3a",
+    cover: "book6.jpg.png",
   },
   {
     no: "08",
@@ -106,6 +113,7 @@ export const books: Book[] = [
     href: "https://www.anystories.app/book/reincarnated-as-the-prince-bl/691589ee8056c3da1276ad12",
     platform: "Anystories",
     cloth: "#4a3a12",
+    cover: "book7.jpg.png",
   },
 ];
 
